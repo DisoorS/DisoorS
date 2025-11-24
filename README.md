@@ -1,144 +1,273 @@
 # Disoor S
 
-**M.Tech in AI | Robotics Engineer | Embedded Systems Developer**
-
-VIT Bhopal University | Mechanical Engineering with AI & Robotics Specialization
+**Integrated M.Tech in Artificial Intelligence**  
+*AI Engineer | Cybersecurity Researcher | AutoML Specialist*
 
 ---
 
 ## Professional Summary
 
-Graduate student specializing in artificial intelligence and robotics with a strong foundation in mechanical engineering. Experienced in developing autonomous systems, computer vision applications, and embedded solutions. Active contributor to robotics research and development with proven track record in competitive hackathons and product development.
+Graduate student specializing in **Artificial Intelligence and Cybersecurity Integration** with expertise in developing automated machine learning systems, intelligent security solutions, and scalable AI frameworks. Demonstrated proficiency in end-to-end ML pipeline development, real-time data processing, and deep learning architecture design. Committed to building innovative solutions that address complex challenges at the intersection of AI, automation, and cybersecurity.
+
+**Core Focus Areas:**
+- Automated Machine Learning (AutoML) systems and frameworks
+- AI-driven cybersecurity threat detection and analysis
+- Real-time collaborative systems and data processing
+- Cloud infrastructure and deployment (AWS)
+- Digital logic design and hardware description languages
+
+---
 
 ## Technical Expertise
 
-### Core Competencies
+### Artificial Intelligence & Machine Learning
 
-**Robotics & Autonomous Systems**
-- Robot Operating System (ROS/ROS 2)
-- Autonomous navigation and path planning
-- Control systems and kinematics
-- Sensor fusion and SLAM
+**Machine Learning**
+- Supervised Learning: Classification, Regression
+- Model Selection & Evaluation
+- Feature Engineering & Data Preprocessing
+- Hyperparameter Optimization (GridSearchCV, Optuna)
+- AutoML Framework Development
 
-**Computer Vision & AI**
-- Deep learning frameworks (TensorFlow, PyTorch)
-- Image processing and object detection
-- Neural network architecture design
-- Real-time vision systems
+**Deep Learning**
+- Neural Network Architectures (CNN, RNN, Transformers)
+- Frameworks: TensorFlow, Keras, PyTorch
+- Model Optimization & Transfer Learning
+- Real-time Inference Systems
 
-**Embedded Systems**
-- Microcontroller programming (ARM, AVR)
-- IoT system architecture
-- Real-time operating systems
-- Hardware-software integration
+### Cybersecurity & AI Integration
 
-### Programming Languages
+**Security Applications**
+- Threat Detection & Anomaly Analysis
+- Zero-Day Attack Prediction Models
+- Deepfake Detection Systems
+- Secure Code Analysis with ML
+- Behavioral Pattern Recognition
 
+**Security Analysis**
+- Vulnerability Assessment
+- Security Data Visualization
+- Automated Threat Response Systems
+
+### Software Development
+
+**Programming Languages**
 ```
-Python  █████████░ 90%
-C/C++   ████████░░ 80%
-Java    ███████░░░ 70%
-Bash    ██████░░░░ 60%
+Python  █████████░ Expert - ML/DL, Automation, Data Processing
+Java    ██████░░░░ Intermediate - Application Development
+Verilog ██████░░░░ Intermediate - FSM, Sequential Logic
+Bash    █████░░░░░ Proficient - Scripting, Automation
 ```
 
-### Technology Stack
+**Development Tools & Practices**
+- Version Control: Git, GitHub
+- Development Environments: Jupyter, VS Code
+- Code Quality & Documentation
+- Agile Development Methodologies
 
-**Development Platforms**
-- Raspberry Pi | Arduino | ESP32
-- Linux (Ubuntu) | Docker | Git
-- Visual Studio Code | Jupyter
+### Cloud & Infrastructure
 
-**Design & Simulation**
-- SolidWorks (CAD/CAM)
-- KiCad (PCB Design)
-- MATLAB/Simulink
+**Amazon Web Services (AWS)**
+- Compute: EC2 Instance Management
+- Storage: S3 Bucket Configuration
+- Security: IAM, Access Control
+- Networking: VPC, Security Groups
+- Solutions Architect Path (In Progress)
 
-**AI/ML Frameworks**
-- TensorFlow | PyTorch | OpenCV
-- Scikit-learn | Keras | NumPy
+**Infrastructure Concepts**
+- Cloud Deployment Strategies
+- Scalable System Architecture
+- Infrastructure as Code Fundamentals
+- DevOps Principles
 
-## Professional Experience
+### Specialized Skills
 
-### Freelance Product Developer
-**VR Creations** | Self-Employed  
-*Product design and development services*
+- **Augmented Reality (AR)**: Educational applications and accessibility tools
+- **Data Visualization**: Interactive dashboards and analytical tools
+- **Real-time Systems**: Collaborative platforms and live data processing
+- **Digital Design**: Finite State Machines (FSM) and sequential logic
 
-- Design and prototype embedded systems for client projects
-- Develop IoT solutions and automation systems
-- Provide technical consulting for robotics applications
+---
 
-### Robotics Club Coordinator
-**VIT Bhopal University**
+## Key Projects
 
-- Lead robotics workshops and technical training sessions
-- Mentor students in robotics competitions and projects
-- Coordinate club activities and collaborative projects
+### AURA-ML: Adaptive User-Guided AutoML System
 
-## Competitive Achievements
+*An intelligent automation framework for end-to-end machine learning workflow*
 
-- **Vguard Hackathon** - Participant
-- **SEBI Hackathon** - Participant  
-- **Global FinTech Fest** - Participant
+**Project Overview:**
+AURA-ML is a comprehensive AutoML system designed to streamline the machine learning development process through intelligent automation and user-guided preferences.
 
-## Current Research & Projects
+**Technical Implementation:**
+- Automated dataset analysis and statistical profiling
+- Intelligent model selection based on data characteristics
+- User preference integration for customized workflows
+- Advanced hyperparameter optimization using Optuna
+- Comprehensive model evaluation and comparison
+- Automated model export and deployment preparation
 
-**Autonomous Robot Development**
-- Implementing computer vision for object recognition and tracking
-- Developing navigation algorithms for indoor environments
-- Integrating sensor arrays for environmental mapping
+**Technology Stack:**
+- **Languages**: Python
+- **ML Frameworks**: TensorFlow, PyTorch, Scikit-learn
+- **Optimization**: Optuna, GridSearchCV
+- **Data Processing**: Pandas, NumPy
 
-**IoT Monitoring Systems**
-- Designing wireless sensor networks for real-time data acquisition
-- Developing cloud-connected monitoring solutions
-- Implementing edge computing for data processing
+**Impact:**
+Reduces model development time by automating repetitive tasks while maintaining flexibility for domain-specific customization.
 
-**UAV Flight Control Systems**
-- Working on autonomous drone navigation
-- Developing flight control algorithms
-- Implementing computer vision for aerial surveillance
+---
 
-## Academic Focus
+### AI-Enhanced Cybersecurity Solutions
 
-**Current Coursework:**
-- Algorithm Design & Analysis
-- CAD/CAM Systems
-- Heat Transfer & Thermodynamics  
-- Design of Machine Elements
-- Competitive Programming
+*Intelligent systems for modern security challenges*
 
-**Research Interests:**
-- Human-Robot Interaction
-- Swarm Robotics
-- Machine Learning for Control Systems
-- Computer Vision for Autonomous Navigation
+#### Deepfake Detection System
 
-## Continuous Learning
+**Objective:** Real-time detection of synthetic media manipulation
 
-- ROS 2 Development and Advanced Topics
-- Deep Learning Architectures and Applications
-- Advanced Control Theory
-- Embedded AI and Edge Computing
-- AI Assistant Development
+**Technical Approach:**
+- Multi-modal analysis (video and audio)
+- Deep learning-based authenticity verification
+- Temporal consistency analysis
+- Integration capabilities with security platforms
 
-## Technical Skills Summary
+**Applications:**
+- Fraud prevention in digital authentication
+- Media verification for journalism and legal proceedings
+- Social media content moderation
 
-| Category | Technologies |
-|----------|-------------|
-| **Languages** | Python, C/C++, Java, Bash |
-| **Hardware** | Raspberry Pi, Arduino, ESP32 |
-| **AI/ML** | TensorFlow, PyTorch, OpenCV |
-| **Robotics** | ROS/ROS2, Computer Vision, SLAM |
-| **Tools** | Git, Docker, Linux, VS Code |
-| **Design** | SolidWorks, KiCad, MATLAB |
+#### Zero-Day Attack Prediction Framework
 
-## Contact & Collaboration
+**Objective:** Proactive identification of unknown security threats
 
-Open to collaborations in robotics, AI research, and embedded systems development. Interested in opportunities related to autonomous systems, computer vision, and innovative product development.
+**Technical Approach:**
+- Behavioral analysis of system activities
+- Pattern recognition for anomalous behavior
+- Machine learning-based threat classification
+- Automated alert and response integration
+
+**Applications:**
+- Enterprise security monitoring
+- Critical infrastructure protection
+- Vulnerability assessment automation
+
+---
+
+## Professional Development
+
+### Current Academic Program
+
+**Integrated M.Tech in Artificial Intelligence**
+- Advanced Machine Learning Techniques
+- Deep Learning Architectures
+- Cybersecurity Fundamentals
+- Cloud Computing and Distributed Systems
+- Research Methodology
+
+### Continuous Learning Initiatives
+
+**Technical Certifications (In Progress)**
+- AWS Certified Solutions Architect - Associate
+- Advanced AutoML and MLOps Practices
+
+**Language Proficiency**
+- Japanese Language: N5 Level
+- Hiragana Script: Proficient
+- Target: N3-N2 Proficiency
+
+**Emerging Technologies**
+- Large Language Models (LLMs)
+- Federated Learning
+- Edge AI and IoT Integration
+- Quantum Machine Learning Concepts
+
+---
+
+## Professional Goals
+
+### Technical Excellence
+- Master advanced AI/ML automation frameworks and methodologies
+- Develop production-grade, industry-standard AI solutions
+- Contribute to open-source ML and cybersecurity projects
+- Publish research in AI and cybersecurity domains
+
+### Career Objectives
+- Secure position in AI research or engineering role
+- Specialize in AI-cybersecurity integration
+- International career opportunities (focus: Japan)
+- Contribute to cutting-edge AI and security innovations
+
+### Knowledge Expansion
+- Advanced cloud architecture and deployment strategies
+- MLOps and production ML systems
+- Cybersecurity certifications (CEH, CISSP path)
+- Cross-cultural technical communication
+
+---
+
+## Technical Skills Matrix
+
+| Domain | Technologies | Proficiency |
+|--------|-------------|-------------|
+| **AI/ML Frameworks** | TensorFlow, PyTorch, Keras, Scikit-learn | Advanced |
+| **Programming** | Python, Java, Verilog, Bash | Advanced |
+| **Cloud Platforms** | AWS (EC2, S3, IAM, VPC) | Intermediate |
+| **Optimization** | Optuna, GridSearchCV, Hyperparameter Tuning | Advanced |
+| **Cybersecurity** | Threat Detection, Anomaly Analysis, ML Security | Intermediate |
+| **Data Processing** | Pandas, NumPy, Data Engineering | Advanced |
+| **Version Control** | Git, GitHub, Collaborative Development | Advanced |
+| **Development Tools** | Jupyter, VS Code, Linux CLI | Advanced |
+
+---
+
+## Research Interests
+
+- **AutoML & Neural Architecture Search**: Automated model design and optimization
+- **Adversarial Machine Learning**: Robustness and security of ML models
+- **Explainable AI (XAI)**: Interpretable and transparent AI systems
+- **Federated Learning**: Privacy-preserving distributed ML
+- **AI for Cybersecurity**: Intelligent threat detection and response
+- **Edge AI**: Efficient models for resource-constrained environments
+
+---
+
+## Contact & Professional Network
+
+**Email:** sdisoor@gmail.com  
+**GitHub:** [github.com/DisoorS](https://github.com/DisoorS)  
+**Location:** India  
+**Career Status:** Open to opportunities
+
+### Areas of Collaboration
+
+- AI/ML research and development projects
+- Cybersecurity innovation initiatives
+- AutoML framework contributions
+- Cloud infrastructure optimization
+- Open-source project collaboration
+- Technical mentorship and knowledge sharing
+
+### Seeking Opportunities In
+
+- AI/ML Engineering Roles
+- Cybersecurity Research Positions
+- Data Science and Analytics
+- Cloud Solutions Architecture
+- Research and Development Teams
+- International positions (particularly Japan)
 
 ---
 
 <div align="center">
 
-**"Building intelligent systems that bridge hardware and artificial intelligence"**
+### Professional Philosophy
+
+**"Engineering intelligent solutions that transform complex challenges into measurable value"**
+
+*Committed to building AI systems that are robust, scalable, and ethically designed*
+
+---
+
+![Profile Views](https://komarev.com/ghpvc/?username=DisoorS&color=blue&style=flat-square)
 
 </div>
